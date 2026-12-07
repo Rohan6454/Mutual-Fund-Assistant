@@ -21,7 +21,7 @@
       "scheme_name": "general",
       "category": "platform_help",
       "notes": "Groww mutual funds help section",
-      "last_scraped": "2026-12-06T12:40:17.981785+00:00",
+      "last_scraped": "2026-12-07T14:15:53.328837+00:00",
       "scrape_status": "ok"
     },
     {
@@ -34,7 +34,7 @@
       "amc": "HDFC Mutual Fund",
       "category": "scheme_specific",
       "notes": "Large cap equity fund scheme page",
-      "last_scraped": "2026-12-06T12:40:20.051207+00:00",
+      "last_scraped": "2026-12-07T14:15:55.529379+00:00",
       "scrape_status": "failed"
     },
     {
@@ -47,7 +47,7 @@
       "amc": "ICICI Prudential",
       "category": "scheme_specific",
       "notes": "Flexi cap equity fund scheme page",
-      "last_scraped": "2026-12-06T12:40:23.641185+00:00",
+      "last_scraped": "2026-12-07T14:15:59.048205+00:00",
       "scrape_status": "ok"
     },
     {
@@ -59,7 +59,7 @@
       "scheme_name": "general",
       "category": "regulatory",
       "notes": "SEBI mutual fund FAQs - regulatory information",
-      "last_scraped": "2026-12-06T12:40:28.221239+00:00",
+      "last_scraped": "2026-12-07T14:16:03.978999+00:00",
       "scrape_status": "ok"
     }
   ]
